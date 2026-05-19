@@ -1,0 +1,7 @@
+[2026-05-19 00:02:38] ERROR: El ID del cliente 'ABC123_Error' debe ser puramente numérico.
+[2026-05-19 00:02:38] ERROR: El correo 'luis_error_com' no tiene un formato válido.
+[2026-05-19 00:02:38] ERROR: Fallo al procesar reserva de Carlos Mendoza: Las horas de reserva de sala deben ser mayores a cero.
+[2026-05-19 00:02:38] ERROR: No se pudo confirmar la reserva debido a un problema con el servicio.
+[2026-05-19 00:02:38] ERROR: Fallo al procesar reserva de Martha Rey: Los días de alquiler de equipos deben ser mayores a cero.
+[2026-05-19 00:02:38] ERROR: No se pudo confirmar la reserva debido a un problema con el servicio.
+[2026-05-19 00:02:38] ERROR: La reserva requiere un objeto Cliente válido.
